@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://procollagen.dr-grandel.es/sitemap.xml

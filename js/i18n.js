@@ -17,11 +17,12 @@ window.DRG_I18N = {
   "ca": "Pro Collagen de Dr. Grandel · informació professional"
  },
  "ca": {
+  "pc.footer.seo1": "Més de Dr. Grandel per a professionals:",
   "pc.top.4": "Què és",
   "pc.top.6": "La línia",
   "pc.top.8": "Suport",
   "pc.top.9": "Contacta",
-  "pc.inicio.10": "Per a professionals de l'estètica",
+  "pc.inicio.10": "Dr. Grandel · Per a professionals de l'estètica",
   "pc.inicio.11": "Pro Collagen. &nbsp;La fermesa que la pell torna a <em>fabricar</em>.",
   "pc.inicio.12": "La línia de fermesa de Dr. Grandel no aporta col·lagen: fa que la pell torni a fabricar el seu. Un protocol de cabina de 50 minuts i cinc referències per a casa amb resultats mesurats. Quan expliques el mecanisme, la conversa deixa de ser de preu.",
   "pc.inicio.13": "Vull treballar Pro Collagen",
@@ -161,13 +162,14 @@ window.DRG_I18N = {
   "pc.footer.170": "Escriu-nos a Instagram"
  },
  "eu": {
+  "pc.footer.seo1": "Dr. Grandel gehiago profesionalentzat:",
   "pc.top.4": "Zer da",
   "pc.top.5": "Kabina",
   "pc.top.6": "Lerroa",
   "pc.top.7": "Marka",
   "pc.top.8": "Laguntza",
   "pc.top.9": "Kontaktua",
-  "pc.inicio.10": "Estetikako profesionalentzat",
+  "pc.inicio.10": "Dr. Grandel · Estetikako profesionalentzat",
   "pc.inicio.11": "Pro Collagen. &nbsp;Azalak berriro <em>ekoizten</em> duen tinkotasuna.",
   "pc.inicio.12": "Dr. Grandel-en tinkotasun-lerroak ez du kolagenorik ematen: azalak berea berriro ekoiztea lortzen du. 50 minutuko kabina-protokolo bat eta emaitza neurtuak dituzten etxerako bost erreferentzia. Mekanismoa azaltzen duzunean, elkarrizketa ez da prezioari buruzkoa izaten.",
   "pc.inicio.13": "Pro Collagen-ekin lan egin nahi dut",
@@ -330,6 +332,7 @@ window.DRG_I18N = {
     $$("[data-i18n-"+a[0]+"]").forEach(function(el){ ORIG_ATTR[a[0]+":"+el.getAttribute("data-i18n-"+a[0])] = el.getAttribute(a[1]); });
   });
   var META = document.querySelector('meta[name="description"]');
+  var CANON = document.querySelector('link[rel="canonical"]'), CANON_BASE = CANON ? CANON.getAttribute("href").split("?")[0] : "";
   var ORIG_TITLE = document.title, ORIG_DESC = META ? META.getAttribute("content") : "";
   var LINKS = $$("a[href]").map(function(a){ return {el:a, href:a.getAttribute("href")}; });
 
@@ -361,6 +364,7 @@ window.DRG_I18N = {
   function apply(l){
     if (LANGS.indexOf(l) < 0) l = "es";
     html.lang = l;
+    if (CANON) CANON.setAttribute("href", CANON_BASE + (l === "es" ? "" : "?lang=" + l));
     $$("[data-i18n]").forEach(function(el){
       var k = el.getAttribute("data-i18n"), v = tr(l, k);
       el.innerHTML = v != null ? v : ORIG[k];
