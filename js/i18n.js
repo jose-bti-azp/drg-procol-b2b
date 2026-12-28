@@ -11,7 +11,7 @@ window.DRG_I18N = {
   }
  },
  "wa": {
-  "ca": "Hola Jose Antonio, sóc professional de l'estètica i m'interessa treballar Pro Collagen de Dr. Grandel."
+  "ca": "Hola Jose Antonio, soc professional de l'estètica i m'interessa treballar Pro Collagen de Dr. Grandel."
  },
  "mail": {
   "ca": "Pro Collagen de Dr. Grandel · informació professional"
@@ -144,9 +144,9 @@ window.DRG_I18N = {
   "pc.espana.142": "Dr. Grandel a Espanya",
   "pc.espana.143": "Una empresa familiar, <em>com la casa que representa</em>",
   "pc.espana.144": "Jose Antonio i la seva família representen Dr. Grandel a Espanya. No ho fan des d'una oficina: fa trenta anys que lideren l'estètica a Barcelona amb Dr. Grandel a les seves pròpies cabines, avui en cinc centres propis.",
-  "pc.espana.145": "Cada protocol que et proposem l'hem aplicat abans, cada dia, amb les nostres clientes. Sabem què funciona a la cabina i què fa que una clienta torni, perquè és el que hem viscut durant tres dècades.",
+  "pc.espana.145": "Cada protocol que et proposem l'hem aplicat abans, cada dia, amb els nostres clients. Sabem què funciona a la cabina i què fa que un client torni, perquè és el que hem viscut durant tres dècades.",
   "pc.espana.146": "D'una família que fa estètica, als professionals que la fan.",
-  "pc.espana.147": "clientes i clients han gaudit de Dr. Grandel",
+  "pc.espana.147": "clients han gaudit de Dr. Grandel",
   "pc.espana.148": "<b>30</b><span>anys a l'estètica de Barcelona</span>",
   "pc.espana.149": "<b>5</b><span>centres propis</span>",
   "pc.contacto.151": "Parlem",
